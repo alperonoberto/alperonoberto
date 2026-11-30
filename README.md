@@ -1,6 +1,7 @@
 <!-- Banner personalizado dinámico -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=200&section=header&text=Alberto%20Sánchez&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Sistemas%20·%20Redes%20·%20Desarrollo%20·%20Ciberseguridad&descAlignY=58&descSize=16" width="100%" alt="Banner de perfil" />
+  <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=200&section=header&text=Alberto%20Sánchez&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Sistemas%20·%20Redes%20·%20Desarrollo%20·%20Ciberseguridad&descAlignY=58&descSize=16" width="100%" alt="Banner de perfil" /> -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=false&text=Alberto+S%C3%A1nchez&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Sistemas+%C2%B7+Redes+%C2%B7+Desarrollo+%C2%B7+Ciberseguridad&descSize=20&descAlign=50&descAlignY=65" width="100%" alt="Banner de perfil" />
 </div>
 
 <!-- Badges de contacto y redes -->
